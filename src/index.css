@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "DM Mono", monospace;
+  --color-stone-bone: #EAE8DF;
+  --color-stone-card: #E2DFD4;
+  --color-espresso: #2C1514;
+  --color-espresso-deep: #210F0E;
+  --color-burgundy: #6F2E32;
+  --color-ink: #1A1514;
+  --color-muted: #7C756D;
+}
+
+html {
+  background-color: #EAE8DF;
+  color: #1A1514;
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.grain-overlay {
+  pointer-events: none;
+  background-image: radial-gradient(rgba(26, 21, 20, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.reveal-mask {
+  overflow: hidden;
+  display: block;
+}
+
+.manifesto-word {
+  display: inline-block;
+  margin-right: 0.24em;
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-line,
+  .scroll-card,
+  .manifesto-word,
+  .hero-float {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
