@@ -38,7 +38,7 @@ const EDITIONS: Edition[] = [
     subtitle: 'Cylinder, speckled bowl & geometric pourer',
     glaze: 'Iron Oxblood & Raw Shigaraki',
     firing: '1,295°C · 48 hrs',
-    dimensions: 'Set of 3 · 120â€“240 mm',
+    dimensions: 'Set of 3 · 120–240 mm',
     notes:
       'Thrown from iron-rich mountain clay left partly unglazed along the foot ring so the raw mineral grain stays exposed to the touch.',
     image: './images/vessels-editorial.jpg',
@@ -731,7 +731,7 @@ export function App() {
             <div className="mt-4 flex items-center justify-between font-mono text-[11px] text-[#6E6760]">
               <span className="inline-flex items-center gap-1.5">
                 <Compass className="w-3.5 h-3.5 text-[#6F2E32]" />
-                35.0116° N, 135.7681° E â€” Kyoto Kiln House
+                35.0116° N, 135.7681° E — Kyoto Kiln House
               </span>
               <span>Batch 14 Drying</span>
             </div>
@@ -824,12 +824,12 @@ export function App() {
                 <div>
                   <p className="font-mono uppercase tracking-wider text-[#EAE8DF] mb-1">Kyoto</p>
                   <p>Nakagyo Ward, Yanaginobanba</p>
-                  <p>Tue â€“ Sat, by appointment</p>
+                  <p>Tue – Sat, by appointment</p>
                 </div>
                 <div>
                   <p className="font-mono uppercase tracking-wider text-[#EAE8DF] mb-1">Copenhagen</p>
                   <p>Bredgade 42, Courtyard B</p>
-                  <p>Wed â€“ Sun, 11:00 â€“ 18:00</p>
+                  <p>Wed – Sun, 11:00 – 18:00</p>
                 </div>
               </div>
             </div>
