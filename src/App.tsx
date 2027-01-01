@@ -838,9 +838,20 @@ export function App() {
             <div className="footer-wordmark text-[clamp(3.6rem,11vw,9.5rem)] font-medium leading-[0.82] tracking-[-0.06em] text-[#EAE8DF]">
               kuro<span className="text-[#6F2E32]">.</span>
             </div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#EAE8DF]/45">
-              © 2027 Kuro Ceramics Studio
-            </p>
+            <div className="flex flex-col sm:items-end gap-2">
+              <a
+                href="https://sowebuild.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-[#EAE8DF]/75 hover:text-[#EAE8DF] transition-colors"
+              >
+                <img src="./brand/sowebuild-symbol.svg" alt="SoWeBuild" className="h-3.5 w-3.5 opacity-85" />
+                <span>Crafted by sowebuild.in</span>
+              </a>
+              <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#EAE8DF]/45">
+                © 2027 Kuro Ceramics Studio
+              </p>
+            </div>
           </div>
         </div>
       </footer>

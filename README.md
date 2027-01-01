@@ -1,37 +1,47 @@
-# Kuro — Architectural Stoneware & Kiln Studio
+﻿# Kuro — Architectural Stoneware & Kiln Studio
 
-An editorial showcase website for **Kuro**, a fictional Kyoto × Copenhagen artisan ceramics studio crafting small-batch wood-ash glazed stoneware.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-111111?style=for-the-badge)](https://monsterflick.github.io/kuro-ceramics/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge)](https://gsap.com)
 
-Built with **Vite + React + Tailwind CSS**, featuring smooth inertia scrolling (**Lenis**), scroll-triggered choreography (**GSAP ScrollTrigger**), custom studio imagery, and an interactive edition archive modal.
+Editorial showcase for an artisan Kyoto × Copenhagen stoneware studio featuring Lenis smooth scroll, GSAP ScrollTrigger choreography, custom studio photography, and interactive edition modals.
 
-## Preview
+> Crafted with care by **[SoWeBuild](https://sowebuild.in)** (sowebuild.in).
+
+## Live Preview
+**[Open Live Site →](https://monsterflick.github.io/kuro-ceramics/)**
+
+## Screenshots
 
 ### Desktop Hero
-![Kuro Desktop Hero](./docs/desktop-hero.png)
+![Desktop Hero](./docs/desktop-hero.png)
 
 ### Full Page Scroll
-![Kuro Full Page](./docs/desktop-full.png)
+![Full Page](./docs/desktop-full.png)
 
-### Mobile View
-![Kuro Mobile Preview](./docs/mobile-preview.png)
-
-## Features
-- **Smooth Scrolling & Motion:** Lenis inertia scrolling paired with GSAP ScrollTrigger — masked hero line reveals, blueprint SVG path drawing, parallax depth layers, word-by-word scrubbed manifesto opacity, animated KPI counters, and section scroll progress indicator.
-- **Reduced Motion Support:** Respects `prefers-reduced-motion` preferences automatically.
-- **Interactive Editions Modal:** Click any ceramic edition card to inspect glaze chemistry, firing temperature, and dimensions.
-- **Original Custom Visuals:** Cohesive generated studio photography matched to the bone-stone (`#EAE8DF`) and deep-espresso (`#2C1514`) palette.
-- **GitHub Pages Ready:** Includes a ready-to-run workflow at `.github/workflows/deploy.yml`.
+### Mobile Preview
+![Mobile Preview](./docs/mobile-preview.png)
 
 ## Local Development
 
-```bash
+`ash
 npm install
 npm run dev
-```
+`
 
 ## Production Build
 
-```bash
+`ash
 npm run build
 npm run preview
-```
+`
+
+---
+
+<p align="center">
+  <img src="./public/brand/sowebuild-symbol.svg" alt="SoWeBuild" width="22" height="22" />
+  <br />
+  <strong>Crafted by <a href="https://sowebuild.in">sowebuild.in</a></strong>
+</p>
