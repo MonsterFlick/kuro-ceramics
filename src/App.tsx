@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -25,8 +25,8 @@ const EDITIONS: Edition[] = [
     title: 'Moss Caddy',
     subtitle: 'Pocket stoneware tea & incense vessel',
     glaze: 'Reduced Sage Ash #402',
-    firing: '1,280Â°C Â· 42 hrs',
-    dimensions: '78 Ã— 78 Ã— 46 mm',
+    firing: '1,280°C · 42 hrs',
+    dimensions: '78 × 78 × 46 mm',
     notes:
       'Wheel-trimmed and pressed into plaster forms for a palm-warm square silhouette, finished with a subtle carved studio star on the lid.',
     image: './images/hero-vessel.jpg',
@@ -37,8 +37,8 @@ const EDITIONS: Edition[] = [
     title: 'Monolith Trio',
     subtitle: 'Cylinder, speckled bowl & geometric pourer',
     glaze: 'Iron Oxblood & Raw Shigaraki',
-    firing: '1,295Â°C Â· 48 hrs',
-    dimensions: 'Set of 3 Â· 120â€“240 mm',
+    firing: '1,295°C · 48 hrs',
+    dimensions: 'Set of 3 · 120â€“240 mm',
     notes:
       'Thrown from iron-rich mountain clay left partly unglazed along the foot ring so the raw mineral grain stays exposed to the touch.',
     image: './images/vessels-editorial.jpg',
@@ -49,7 +49,7 @@ const EDITIONS: Edition[] = [
     title: 'Kiln Archive',
     subtitle: 'Seasonal drying-shelf architectural studies',
     glaze: 'Pale Oat & Unfired Bisque',
-    firing: 'Slow Air-Dry Â· 14 Days',
+    firing: 'Slow Air-Dry · 14 Days',
     dimensions: 'Commission Series',
     notes:
       'Small numbered runs crafted for quiet dining rooms, galleries, and listening spaces where weight, light, and surface tension matter.',
@@ -63,21 +63,21 @@ const STAGES = [
     title: 'Local Mineral Clay',
     detail:
       'We blend iron-bearing mountain stoneware with coarse river grog, wedging each block by hand until air pockets disappear.',
-    temp: 'Ambient Â· 72 hrs rest',
+    temp: 'Ambient · 72 hrs rest',
   },
   {
     step: '02',
     title: 'Slow Bisque & Trim',
     detail:
       'Every vessel dries slowly on pale oak shelving before careful foot trimming and a first low-temperature stabilization fire.',
-    temp: '920Â°C Â· 18 hrs',
+    temp: '920°C · 18 hrs',
   },
   {
     step: '03',
     title: 'Wood-Ash Reduction',
     detail:
       'Sealed inside our brick chamber, natural cedar ash fuses directly to the clay body, producing velvety matte rims no factory can repeat.',
-    temp: '1,280Â°C Â· 42 hrs',
+    temp: '1,280°C · 42 hrs',
   },
 ];
 
@@ -478,7 +478,7 @@ export function App() {
         <div className="relative z-20 mx-auto max-w-4xl px-6 text-center">
           <div className="hero-fade inline-flex items-center gap-2 rounded-full bg-[#E2DFD4] border border-[#1A1514]/8 px-3.5 py-1.5 text-[11px] font-medium tracking-wide text-[#1A1514]/80 mb-6">
             <span className="h-2 w-2 rounded-xs bg-[#6F2E32]" />
-            Fired at 1,280Â°C Â· Kyoto &amp; Copenhagen
+            Fired at 1,280°C · Kyoto &amp; Copenhagen
           </div>
 
           <h1 className="text-[clamp(2.8rem,6.4vw,5.4rem)] font-medium leading-[1.03] tracking-[-0.045em] text-[#1A1514]">
@@ -546,7 +546,7 @@ export function App() {
                 <span>Ash Glaze</span>
                 <span className="rounded bg-[#6F2E32] px-1.5 py-0.5 text-[9px] text-[#EAE8DF]">#402</span>
               </div>
-              <p className="mt-3 text-xl font-medium tracking-tight">1,280Â°C</p>
+              <p className="mt-3 text-xl font-medium tracking-tight">1,280°C</p>
               <p className="mt-1 text-[11px] text-[#EAE8DF]/55">Peak reduction heat</p>
               <div className="mt-4 flex items-center justify-between">
                 <RadialMetric percent={84} color="#D8A69E" />
@@ -626,10 +626,10 @@ export function App() {
               <div
                 className="kpi-number text-[clamp(2.5rem,4.5vw,3.6rem)] font-medium tracking-[-0.04em]"
                 data-target="1280"
-                data-suffix="Â°C"
+                data-suffix="°C"
                 data-comma="true"
               >
-                0Â°C
+                0°C
               </div>
               <p className="mt-2 text-xs sm:text-sm text-[#EAE8DF]/60">Peak Wood-Ash Firing</p>
             </div>
@@ -731,7 +731,7 @@ export function App() {
             <div className="mt-4 flex items-center justify-between font-mono text-[11px] text-[#6E6760]">
               <span className="inline-flex items-center gap-1.5">
                 <Compass className="w-3.5 h-3.5 text-[#6F2E32]" />
-                35.0116Â° N, 135.7681Â° E â€” Kyoto Kiln House
+                35.0116° N, 135.7681° E â€” Kyoto Kiln House
               </span>
               <span>Batch 14 Drying</span>
             </div>
@@ -850,7 +850,7 @@ export function App() {
                 <span>Crafted by sowebuild.in</span>
               </a>
               <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#EAE8DF]/45">
-                Â© 2027 Kuro Ceramics Studio
+                © 2027 Kuro Ceramics Studio
               </p>
             </div>
           </div>
